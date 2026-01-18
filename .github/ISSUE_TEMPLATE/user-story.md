@@ -26,7 +26,7 @@ assignees: ''
  ### Acceptance Criteria  
    
  ```gherkin
- Given [some context]
- When [certain action is taken]
- Then [the outcome of action is observed]
+ Given there are 2 products in the catalog
+ When i create another product
+ Then there are three products in the catalog
  ```
